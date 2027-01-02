@@ -70,3 +70,8 @@ En esta sexta kata he trabajado la **persistencia con SQLite** en Java aplicando
 ## Repetición deliberada
 
 La kata se ha repetido en el repositorio con el mismo alcance (conexión JDBC, consultas parametrizadas, mapeo de `ResultSet` a `Person`, puerto de salida `PersonStore` y ejecución desde `Main`), manteniendo un historial de commits claro sin usar `Amend`. Entre iteraciones se han introducido pequeñas variaciones, como la actualización de los datos de prueba en `db/schema.sql` y `Main.java` (`Jose` y `Miguel`) y la comprobación de los distintos modos de ejecución.
+
+
+
+## Vídeo 
+Enlace al vídeo de la kata 6: https://youtu.be/vkFIm-wBtOQ
